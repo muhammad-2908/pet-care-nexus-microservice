@@ -1,0 +1,72 @@
+<Solution>
+  <Folder Name="/docs/" />
+  <Folder Name="/scripts/" />
+  <Folder Name="/src/" />
+  <Folder Name="/src/ApiGateway/">
+    <Project Path="PetCareNexus.ApiGateway/PetCareNexus.ApiGateway.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/" />
+  <Folder Name="/src/Services/Appointment/">
+    <Project Path="PetCareNexus.Appointment.API/PetCareNexus.Appointment.API.csproj" />
+    <Project Path="PetCareNexus.Appointment.Application/PetCareNexus.Appointment.Application.csproj" />
+    <Project Path="PetCareNexus.Appointment.Domain/PetCareNexus.Appointment.Domain.csproj" />
+    <Project Path="PetCareNexus.Appointment.Infrastructure/PetCareNexus.Appointment.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Billing/">
+    <Project Path="PetCareNexus.Billing.API/PetCareNexus.Billing.API.csproj" />
+    <Project Path="PetCareNexus.Billing.Application/PetCareNexus.Billing.Application.csproj" />
+    <Project Path="PetCareNexus.Billing.Domain/PetCareNexus.Billing.Domain.csproj" />
+    <Project Path="PetCareNexus.Billing.Infrastructure/PetCareNexus.Billing.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Identity/">
+    <Project Path="PetCareNexus.Identity.API/PetCareNexus.Identity.API.csproj" />
+    <Project Path="PetCareNexus.Identity.Application/PetCareNexus.Identity.Application.csproj" />
+    <Project Path="PetCareNexus.Identity.Domain/PetCareNexus.Identity.Domain.csproj" />
+    <Project Path="PetCareNexus.Identity.Infrastructure/PetCareNexus.Identity.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Inventory/">
+    <Project Path="PetCareNexus.Inventory.API/PetCareNexus.Inventory.API.csproj" />
+    <Project Path="PetCareNexus.Inventory.Application/PetCareNexus.Inventory.Application.csproj" />
+    <Project Path="PetCareNexus.Inventory.Domain/PetCareNexus.Inventory.Domain.csproj" />
+    <Project Path="PetCareNexus.Inventory.Infrastructure/PetCareNexus.Inventory.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/MedicalRecords/">
+    <Project Path="PetCareNexus.MedicalRecords.API/PetCareNexus.MedicalRecords.API.csproj" />
+    <Project Path="PetCareNexus.MedicalRecords.Application/PetCareNexus.MedicalRecords.Application.csproj" />
+    <Project Path="PetCareNexus.MedicalRecords.Domain/PetCareNexus.MedicalRecords.Domain.csproj" />
+    <Project Path="PetCareNexus.MedicalRecords.Infrastructure/PetCareNexus.MedicalRecords.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Notification/">
+    <Project Path="PetCareNexus.Notification.API/PetCareNexus.Notification.API.csproj" />
+    <Project Path="PetCareNexus.Notification.Application/PetCareNexus.Notification.Application.csproj" />
+    <Project Path="PetCareNexus.Notification.Domain/PetCareNexus.Notification.Domain.csproj" />
+    <Project Path="PetCareNexus.Notification.Infrastructure/PetCareNexus.Notification.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Pet/">
+    <Project Path="PetCareNexus.Pet.API/PetCareNexus.Pet.API.csproj" Id="f2767710-f9fa-40f7-b256-9045422b7a45" />
+    <Project Path="PetCareNexus.Pet.Application/PetCareNexus.Pet.Application.csproj" Id="a85353ab-34bd-4cdc-8fc9-e0298edd3651" />
+    <Project Path="PetCareNexus.Pet.Domain/PetCareNexus.Pet.Domain.csproj" Id="1e700277-a00a-4cdd-b287-ce508839e867" />
+    <Project Path="PetCareNexus.Pet.Infrastructure/PetCareNexus.Pet.Infrastructure.csproj" Id="7f18ddc6-bda0-4f10-ae56-b12ae9d6914c" />
+  </Folder>
+  <Folder Name="/src/Services/PetOwner/">
+    <Project Path="PetCareNexus.PetOwner.API/PetCareNexus.PetOwner.API.csproj" Id="cd255e4b-f2f1-4233-b021-66d34315adf8" />
+    <Project Path="PetCareNexus.PetOwner.Application/PetCareNexus.PetOwner.Application.csproj" Id="e3487207-fee9-4632-9e55-8d77859c8df2" />
+    <Project Path="PetCareNexus.PetOwner.Domain/PetCareNexus.PetOwner.Domain.csproj" Id="fba8c9bf-6acb-4faa-8903-9939f29374e2" />
+    <Project Path="PetCareNexus.PetOwner.Infrastructure/PetCareNexus.PetOwner.Infrastructure.csproj" Id="5a8d6239-fdc2-4bd3-a2d0-8039a7502da8" />
+  </Folder>
+  <Folder Name="/src/Services/Reporting/">
+    <Project Path="PetCareNexus.Reporting.API/PetCareNexus.Reporting.API.csproj" Id="575d4606-c4a1-49f6-ad3a-ce2d76401eb7" />
+    <Project Path="PetCareNexus.Reporting.Application/PetCareNexus.Reporting.Application.csproj" Id="b8ad0554-27c7-4e7a-a1b4-26cf1a4df565" />
+    <Project Path="PetCareNexus.Reporting.Domain/PetCareNexus.Reporting.Domain.csproj" Id="a7f385b0-161d-432a-8f57-9247851655a1" />
+    <Project Path="PetCareNexus.Reporting.Infrastructure/PetCareNexus.Reporting.Infrastructure.csproj" Id="06caeea5-1be3-4d2e-9aa4-a4d43045dda8" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="PetCareNexus.Shared.Common/PetCareNexus.Shared.Common.csproj" />
+    <Project Path="PetCareNexus.Shared.Contracts/PetCareNexus.Shared.Contracts.csproj" />
+    <Project Path="PetCareNexus.Shared.Infrastructure/PetCareNexus.Shared.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="PetCareNexus.Identity.IntegrationTests/PetCareNexus.Identity.IntegrationTests.csproj" Id="9f434b46-bed8-4785-ac02-d81a0c736e67" />
+    <Project Path="PetCareNexus.Identity.UnitTests/PetCareNexus.Identity.UnitTests.csproj" Id="42519e89-c856-4f09-8db3-b847f5d676df" />
+  </Folder>
+</Solution>

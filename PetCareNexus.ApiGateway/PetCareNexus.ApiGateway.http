@@ -1,0 +1,6 @@
+@PetCareNexus.ApiGateway_HostAddress = http://localhost:5262
+
+GET {{PetCareNexus.ApiGateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

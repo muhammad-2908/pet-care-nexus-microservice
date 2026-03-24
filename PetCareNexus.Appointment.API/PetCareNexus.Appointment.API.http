@@ -1,0 +1,6 @@
+@PetCareNexus.Appointment.API_HostAddress = http://localhost:5123
+
+GET {{PetCareNexus.Appointment.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
